@@ -10,7 +10,8 @@ The version 1.0.0+ consists of the following (not?)working executables:
     ERROR: Can't parse clamd configuration file /usr/local/etc/clamd.conf
     << /usr/local/etc/clamd.conf.sample (https://pkgs.org/search/?q=clamav)
 * clamdtop
-* clamscan
+* clamscan <br />
+    LibClamAV Error: cl_load(): No such file or directory: /usr/local/share/clamav
 * clamsubmit
 * freshclam <br />
     ERROR: Can't open/parse the config file /usr/local/etc/freshclam.conf
